@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kanban Board</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <div class="query bg">
+            <div class="queryBox">
+                <input id="title" placeholder="task title">
+                <textarea id="description" placeholder="task description"></textarea>
+                <button id="submitBtn">Submit</button>
+            </div>
+        </div>
+
+        <main>
+            <section class="nav">
+                <h2>Kanban</h2>
+                <button id="addBtn">Click to Add New</button>
+            </section>
+
+            <section class="boards">
+                <div class="board" id="to-do">
+                    <div class="boardNav">
+                        <h3 class="heading">To Do</h3>
+                        <h3 class="count">0</h3>
+                    </div>
+                    <!-- <div draggable="true" class="task">
+                        <h2>Task 1</h2> 
+                        <p>Description</p> 
+                        <button id="deleteBtn" class="deleteBtn">Delete</button> 
+                    </div> -->
+                </div>
+
+                <div class="board" id="progress">
+                    <div class="boardNav">
+                        <h3 class="heading">In Progress</h3>
+                        <h3 class="count">0</h3>
+                    </div>
+                </div>
+
+                <div class="board" id="done">
+                    <div class="boardNav">
+                        <h3 class="heading">Done</h3>
+                        <h3 class="count">0</h3>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
